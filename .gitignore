@@ -1,0 +1,15 @@
+# Large data file (278MB) - download from Google Drive link in README
+data/train_1.csv
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+case_study.pdf
+pdf_content.txt
+extract_pdf.py
